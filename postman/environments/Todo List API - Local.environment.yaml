@@ -1,0 +1,8 @@
+name: Todo List API - Local
+values:
+  - key: baseUrl
+    value: ''
+  - key: todoId
+    value: ''
+  - key: categoryId
+    value: ''
